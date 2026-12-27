@@ -1,0 +1,33 @@
+{
+ "n": 5683,
+ "name": "Heat, Sun & Hydration Guide",
+ "function": "Interactive heat, sun & hydration guide with educational guidance, myths and truths and FAQs",
+ "palette": "#bdb2ff",
+ "layout": "cross",
+ "port": 56830,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  18.0,
+  2.57,
+  13.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (heat and hydration habits)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"18\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\"/><path d=\"M60 16 v10 M60 78 v10 M24 52 h10 M86 52 h10 M34 26 l7 7 M79 71 l7 7 M86 26 l-7 7 M41 71 l-7 7\" stroke=\"#bdb2ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M34 106 h52\" stroke=\"#bdb2ff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
